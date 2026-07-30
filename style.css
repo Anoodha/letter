@@ -1,0 +1,153 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #e0f7fa, #80deea);
+  color: #333;
+  background-image: url("images/foot.png");
+  background-repeat: repeat;
+  background-size: 360px;
+  background-position: center;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 3em;
+  color: #3b5998;
+}
+.hero p {
+  font-size: 1.2em;
+  margin: 20px 0;
+}
+.hero button {
+  padding: 12px 24px;
+  background: #3b5998;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Timeline */
+.timeline {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.timeline-item {
+  margin: 40px 0;
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: all 0.8s ease;
+}
+
+.timeline-item:nth-child(even) {
+  transform: translateX(50px); /* slide in from right */
+  margin-left: 80px;           /* shift row to the right */
+}
+
+.timeline-item:nth-child(odd) {
+  margin-right: 80px;          /* shift row to the left */
+}
+
+.timeline-item.show {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.timeline-item img {
+  width: 400px;              /* bigger size than before */
+  border-radius: 12px;
+  border: 3px solid #a9aaae;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* smooth hover effect */
+}
+
+/* Hover effect */
+.timeline-item img:hover {
+  transform: scale(1.05); /* zoom in slightly */
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3); /* add shadow glow */
+  cursor: pointer;
+}
+
+
+/* Countdown */
+.countdown {
+  text-align: center;
+  background: #fff;
+  padding: 20px;
+  border-top: 2px solid #3b5998;
+}
+
+/* Letter Trigger */
+.letter-trigger {
+  text-align: center;
+  margin: 40px 0;
+}
+.letter-trigger button {
+  padding: 12px 24px;
+  background: #3b5998;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Paper Letter Popup */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+.letter-paper {
+ background: #fff url('images/paper.png'); /* optional paper texture */
+  /*background: #fffdf5;  paper-like cream */
+  margin: 5% auto;
+  padding: 40px;
+  width: 70%;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.3);
+  font-family: 'Dancing Script', cursive;
+  position: relative;
+}
+
+
+
+.letter-paper h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.letter-paper p {
+  font-size: 1.4em;
+  line-height: 1.6em;
+}
+#closePopup {
+  position: absolute;
+  top: 10px;
+  right: 20px;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Glassmorphism container */
+.glass-box {
+  background: rgba(255, 255, 255, 0.5); /* semi-transparent white */
+  border-radius: 15px;
+  backdrop-filter: blur(10px); /* frosted glass blur */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 40px;
+  text-align: center;
+  box-shadow: 0 4px 30px rgba(0,0,0,0.1);
+}
